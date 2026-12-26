@@ -1,0 +1,73 @@
+(footprint "MOUNTINGHOLE_5MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Value" "MOUNTINGHOLE_5MM"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd7cb7fa-102b-4dd4-83bb-5a8e0e766849")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c783b875-8d8b-4899-85d7-0a8ca336cfb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start 5 0.0122)
+		(mid -5.000016 -0.0147)
+		(end 5 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "bc911e7b-8d18-4948-ac01-876eef2e670b")
+	)
+	(fp_arc
+		(start 5.25 0.0128)
+		(mid -5.250017 -0.0144)
+		(end 5.25 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "80a24b7b-a3c6-4923-b13d-b0019631d4aa")
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "13c07544-f1bd-4fcf-a556-301881f1188a")
+	)
+	(embedded_fonts no)
+)

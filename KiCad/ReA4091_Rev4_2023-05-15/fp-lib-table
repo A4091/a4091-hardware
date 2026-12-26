@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ReA4091")(type "KiCad")(uri "${KIPRJMOD}/ReA4091.pretty")(options "")(descr "ReA4091 EasyEDA import"))
+)

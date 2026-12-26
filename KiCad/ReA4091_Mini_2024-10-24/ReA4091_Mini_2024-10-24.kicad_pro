@@ -1,0 +1,117 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_hole_clearance": 0.15,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      },
+      "track_widths": [
+        0,
+        0.15,
+        0.2,
+        0.254,
+        0.4,
+        0.8
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.6096,
+          "drill": 0.3048
+        }
+      ]
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "ReA4091_Mini_2024-10-24.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.6096,
+        "via_drill": 0.3048
+      },
+      {
+        "name": "Power",
+        "clearance": 0.18,
+        "track_width": 0.2,
+        "via_diameter": 0.6096,
+        "via_drill": 0.3048
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [
+    [
+      "529bf612-f195-59df-b2f6-500d99f5bc28",
+      "Root"
+    ],
+    [
+      "0877b54d-6cdd-506b-b1bd-d014dd3a783f",
+      "NCR53C710"
+    ],
+    [
+      "15fbfc2d-6353-5554-a908-2400bad9e9a7",
+      "PLD Symbols"
+    ],
+    [
+      "684e18c0-5145-5291-9c55-7860caed7cea",
+      "Zorro"
+    ],
+    [
+      "235985f2-a0c8-5200-81b9-e296bbe70b3d",
+      "SCSI"
+    ],
+    [
+      "0323a057-788d-586e-893c-b5fd357d0d23",
+      "Power"
+    ],
+    [
+      "3e354adf-a085-56b8-9fd1-01f158c52f24",
+      "PLDs"
+    ]
+  ],
+  "text_variables": {},
+  "schematic": {
+    "drawing_sheet_file": "${KIPRJMOD}/Frame.kicad_wks",
+    "page_layout_descr_file": "${KIPRJMOD}/Frame.kicad_wks",
+    "connection_grid_size": 10.0,
+    "meta": {
+      "version": 1
+    }
+  }
+}

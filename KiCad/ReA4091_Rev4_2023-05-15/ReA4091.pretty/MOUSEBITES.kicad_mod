@@ -1,0 +1,76 @@
+(footprint "MOUSEBITES"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Value" "MOUSEBITES"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "571c4ee6-4a51-41f3-ae7e-3fa155bb3431")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "36bdde60-c9f5-45d7-aeaf-0a2595b21c08")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at -1.9999 0)
+		(size 0.4998 0.4998)
+		(drill 0.4998)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b8ec7820-c194-40e2-b711-7f579255b824")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.9999 0)
+		(size 0.4998 0.4998)
+		(drill 0.4998)
+		(layers "*.Cu" "*.Mask")
+		(uuid "adc2e084-a29f-41ae-86ab-5f5cdd060472")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.0001 0)
+		(size 0.4998 0.4998)
+		(drill 0.4998)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ed5c9234-101b-42aa-95d1-3296d339236a")
+	)
+	(pad "" np_thru_hole circle
+		(at 1 0)
+		(size 0.4998 0.4998)
+		(drill 0.4998)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fba44576-51a1-42b4-b6e0-53720556d3e5")
+	)
+	(pad "" np_thru_hole circle
+		(at 2 0)
+		(size 0.4998 0.4998)
+		(drill 0.4998)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ca833f3e-13fc-45c8-b2fe-ac5b071279f7")
+	)
+	(embedded_fonts no)
+)

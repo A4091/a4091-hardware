@@ -1,0 +1,2333 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c5ba1633-74e1-5500-9baf-a132f9aeb70c")
+	(paper "User" 322 222)
+	(title_block
+		(title "ReA4091 - PLD Symbols")
+		(date "2022-10-19")
+		(rev "Rev3")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 219.964 189.6212)
+		(end 279.654 204.8612)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "63750733-0220-42e9-90af-ca8db7f188ff")
+	)
+	(rectangle
+		(start 195.834 183.2712)
+		(end 310.134 211.2112)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7d84742e-d7f9-4e2e-904e-565fdde14fb5")
+	)
+	(polyline
+		(pts
+			(xy 279.654 183.2712) (xy 279.654 199.7812) (xy 310.134 199.7812)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "98b9ebbd-ddcf-4dd8-99b7-b632abe53f9e")
+	)
+	(rectangle
+		(start 219.964 194.7012)
+		(end 279.654 199.7812)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b100bc6e-0eab-455a-8e33-ca18360a41b5")
+	)
+	(rectangle
+		(start 8.89 9.0526)
+		(end 312.674 213.7766)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ccc0afed-d748-4229-ba80-53254a615197")
+	)
+	(rectangle
+		(start 11.43 11.5926)
+		(end 310.134 211.2366)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dc4c624d-36fd-4274-97f1-646d36f5cd91")
+	)
+	(text "!DS - SCSI data strobe"
+		(exclude_from_sim no)
+		(at 113.03 91.2876 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0143c2a0-a705-44ad-8b87-04570f91c266")
+	)
+	(text "!EBR - Z3 bus request"
+		(exclude_from_sim no)
+		(at 113.03 96.9772 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "03eebe95-c0a8-450f-8f5e-72371fcb359a")
+	)
+	(text "!ABOEH - High order address transfer enable"
+		(exclude_from_sim no)
+		(at 20.32 94.1324 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "05264659-aa14-4936-b667-9545f5b70e86")
+	)
+	(text "D"
+		(exclude_from_sim no)
+		(at 310.515 185.8366 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "06726d47-0a88-4d04-8c51-a398735cc6e0")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 285.242 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "06fd95ab-a403-416f-a745-a686343b61be")
+	)
+	(text "BA3 - SCSI burst address"
+		(exclude_from_sim no)
+		(at 20.32 127.3048 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "070db734-90a5-4186-b190-16e4d269ab43")
+	)
+	(text "!CFGIN - Configuration chain input"
+		(exclude_from_sim no)
+		(at 20.32 155.7528 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "07da521c-21cc-41a5-90c6-5cc74b87d383")
+	)
+	(text "!SINT - SCSI interrupt"
+		(exclude_from_sim no)
+		(at 215.9 138.2776 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e3a8d39-c591-4481-83a3-764d8d4ecbf7")
+	)
+	(text "SSBR - Synched SCSI bus request"
+		(exclude_from_sim no)
+		(at 215.9 155.3464 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fc650bc-b922-4aef-847b-fd97bc074f0b")
+	)
+	(text "A4091"
+		(exclude_from_sim no)
+		(at 284.48 194.31 0)
+		(effects
+			(font
+				(size 3.556 3.556)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "10b37203-2512-4657-93f2-ca04fed058a6")
+	)
+	(text "!MASTER - SCSI chip owns the A4091 bus"
+		(exclude_from_sim no)
+		(at 215.9 57.15 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "124a0e15-c0ad-4946-b579-7e69ba6d7595")
+	)
+	(text "!NS0 - ROM access counter (internal)"
+		(exclude_from_sim no)
+		(at 215.9 77.0636 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "139e7e3f-9a58-44fc-a16d-c7c2693fa4b5")
+	)
+	(text "BFCS - 2:A4091 local Z3 cycle strobe"
+		(exclude_from_sim no)
+		(at 20.32 138.684 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "14dde8c4-85aa-41d4-a408-8f77fec69cb1")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 185.674 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "18300463-b192-42db-9652-fad33b3be248")
+	)
+	(text "!DCNT - State bit for Z3 stuff (internal)"
+		(exclude_from_sim no)
+		(at 113.03 62.8396 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "18b56786-2c3d-4b70-8d06-11d6b0aeaf93")
+	)
+	(text "!SBR - SCSI bus request"
+		(exclude_from_sim no)
+		(at 215.9 121.2088 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1984d0d2-7ae3-4d98-a58f-635848ad594c")
+	)
+	(text "1993"
+		(exclude_from_sim no)
+		(at 261.62 193.04 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "19d867c7-8f04-4f27-8ef1-61d2211fedb2")
+	)
+	(text "!MATCH - Address comparator match"
+		(exclude_from_sim no)
+		(at 215.9 59.9948 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "19e7ad20-c7d7-4ec9-a86e-e5ee86507062")
+	)
+	(text "!DS3 - Z3 high order data strobe"
+		(exclude_from_sim no)
+		(at 113.03 82.7532 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1adc38b5-89ee-496a-93ef-66aaaed44469")
+	)
+	(text "READ - Z3 read strobe (signal/cycle)"
+		(exclude_from_sim no)
+		(at 215.9 104.14 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b821c28-7ddc-49ba-b3e5-d9b7e628e765")
+	)
+	(text "A18 - Address A18"
+		(exclude_from_sim no)
+		(at 20.32 82.7532 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c99a8df-bc92-4229-82a4-cf5bc8d4917d")
+	)
+	(text "INTREC - Interrupt register access"
+		(exclude_from_sim no)
+		(at 113.03 147.2184 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d1b35bb-70b1-45d1-ad30-01f2ada21188")
+	)
+	(text "Commodore"
+		(exclude_from_sim no)
+		(at 222.504 188.3512 0)
+		(effects
+			(font
+				(size 2.8448 2.8448)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ed50dbf-32b1-487c-956f-1120066271d3")
+	)
+	(text "Reverse By:"
+		(exclude_from_sim no)
+		(at 221.234 198.5112 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "21c7d5e7-43d2-471e-8c86-7be3fa373c3e")
+	)
+	(text "!DTACK - Z3 termination cycle"
+		(exclude_from_sim no)
+		(at 113.03 85.598 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "24661e54-4f3c-4b16-96b7-f8f1859546db")
+	)
+	(text "!SBG - SCSI bus grant"
+		(exclude_from_sim no)
+		(at 215.9 118.364 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "24d3659a-8762-48d5-9ed9-edecd56f5c77")
+	)
+	(text "A5 - Address A5"
+		(exclude_from_sim no)
+		(at 20.32 71.374 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "26c95875-357f-4934-9eae-485504d4372d")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 9.271 86.2686 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2770c0df-07ff-419d-80cd-4a3251d6922b")
+	)
+	(text "!SLAVEOE - Slave output enable"
+		(exclude_from_sim no)
+		(at 215.9 146.812 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "28e56f19-c808-4999-968b-9a51a6ce14be")
+	)
+	(text "A19 - Address A19"
+		(exclude_from_sim no)
+		(at 20.32 85.598 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a3be0fc-40c1-4227-9b59-57871cf59f2b")
+	)
+	(text "!ROM - System ROM access"
+		(exclude_from_sim no)
+		(at 215.9 112.6744 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ab51c9f-2d24-4729-af90-dcb5391fa0c3")
+	)
+	(text "2021-11-19"
+		(exclude_from_sim no)
+		(at 261.62 203.2 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ab7aa1e-ce1a-40e5-9332-3032535c3715")
+	)
+	(text "!CLK - 2:25MHz system clock"
+		(exclude_from_sim no)
+		(at 20.32 169.9768 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cb29f4e-442b-4110-a11e-f27c0d9e1176")
+	)
+	(text "CFGLT - Configuration address latch (on 0->1)"
+		(exclude_from_sim no)
+		(at 20.32 161.4424 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e6623d2-af67-489e-9064-d99b8f6ba8a6")
+	)
+	(text "Schematic"
+		(exclude_from_sim no)
+		(at 286.258 187.5892 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f3f295d-2bb1-4f29-9415-3c477f2263cc")
+	)
+	(text "SR"
+		(exclude_from_sim no)
+		(at 240.03 198.12 0)
+		(effects
+			(font
+				(size 1.6002 1.6002)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3031aea3-dcf1-4998-ad14-3938e0cac70c")
+	)
+	(text "components can be found on the Internet. The below can be used as a quick reference for symbols used"
+		(exclude_from_sim no)
+		(at 20.32 39.7154 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "309daf02-508d-49f4-97a6-0ced889b4593")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 310.515 86.2686 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3578dfd2-b5dd-4306-b0ae-208d451d3b7d")
+	)
+	(text "!Z2D - Data is transfered from Z3 bus"
+		(exclude_from_sim no)
+		(at 215.9 158.1912 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3944aa58-bec1-4400-8112-8826d2327da6")
+	)
+	(text "A17 - Address A17"
+		(exclude_from_sim no)
+		(at 20.32 79.9084 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e8443ee-768f-4666-abc5-077f2dff1fd7")
+	)
+	(text "!CBREQ - SCSI burst request"
+		(exclude_from_sim no)
+		(at 20.32 152.908 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4542437e-99dc-405f-b267-287fdc38f112")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 86.106 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ade4faa-d3c1-4268-80b2-81e64a075e9f")
+	)
+	(text "The GAL/PAL devices on page 5 are programmed with gate configurations which consolidate what would be"
+		(exclude_from_sim no)
+		(at 20.32 31.75 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cd67c2b-3e1c-43f6-84a4-e69cd0deea32")
+	)
+	(text "!SHUNT - Z2 configuration shunt (0=Z2 1=Z3)"
+		(exclude_from_sim no)
+		(at 215.9 126.8984 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ce0fc17-df98-43a7-9c05-b66972337bae")
+	)
+	(text "!NS2 - ROM access counter (internal)"
+		(exclude_from_sim no)
+		(at 215.9 82.7532 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d1b876c-e9d0-4061-8d15-379e5405c685")
+	)
+	(text "C7M - Z3 arbiter clock"
+		(exclude_from_sim no)
+		(at 20.32 147.2184 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "52bd2aec-46ec-48f5-9928-7bc6978c3516")
+	)
+	(text "A3 - Address A3"
+		(exclude_from_sim no)
+		(at 20.32 65.6844 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "547acdbe-1d73-4b24-97bf-b13c6e5439c0")
+	)
+	(text "!INT - We generated an interrupt"
+		(exclude_from_sim no)
+		(at 113.03 135.8392 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "55572292-3eb6-404b-9abf-e0ede4239616")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 36.322 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "556df77b-2901-42ea-a893-b8fdf703e545")
+	)
+	(text "Dave Haynie"
+		(exclude_from_sim no)
+		(at 240.03 193.04 0)
+		(effects
+			(font
+				(size 1.6002 1.6002)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "55e147ad-e8d0-4da0-86c3-b0e96a8725a2")
+	)
+	(text "Capture By:"
+		(exclude_from_sim no)
+		(at 221.234 203.5912 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "571bdb4c-508f-4283-bb80-59213c537bc8")
+	)
+	(text "SIZ0 - SCSI transfer size"
+		(exclude_from_sim no)
+		(at 215.9 132.588 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "58ad87bd-9d13-4caf-aa9e-f8088923fb4f")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 285.242 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "58c96f7a-7c59-4668-8975-2b2e0f06ad1d")
+	)
+	(text "in those programming files."
+		(exclude_from_sim no)
+		(at 20.32 43.6982 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a1f637e-1ea3-4309-a9f7-a23eaf084551")
+	)
+	(text "D"
+		(exclude_from_sim no)
+		(at 9.271 185.8366 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a5aa51c-33a7-4c58-9d9e-cd101fe3232e")
+	)
+	(text "!STERM - SCSI termination"
+		(exclude_from_sim no)
+		(at 215.9 163.8808 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a972105-517c-48de-986e-9e06e574254d")
+	)
+	(text "!MYBUS - The A4091 has the bus"
+		(exclude_from_sim no)
+		(at 215.9 68.5292 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b3be16a-6480-4364-b1e4-716cb10bf911")
+	)
+	(text "!EDTACK - Z3 data acknowledge, on bus"
+		(exclude_from_sim no)
+		(at 113.03 99.822 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b5114a3-651f-454d-a28e-62f4f879d77f")
+	)
+	(text "DMASTER - Master delayed"
+		(exclude_from_sim no)
+		(at 113.03 65.6844 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "623a583d-2766-420d-b64a-524155484f8a")
+	)
+	(text "!RST - System reset"
+		(exclude_from_sim no)
+		(at 215.9 115.5192 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "64314e39-7a38-4873-8efe-de45f1492598")
+	)
+	(text "365120"
+		(exclude_from_sim no)
+		(at 280.67 203.2 0)
+		(effects
+			(font
+				(size 1.9558 1.9558)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "66c8de3a-d71b-431d-b402-60b55ce41ef0")
+	)
+	(text "CDH"
+		(exclude_from_sim no)
+		(at 240.03 203.2 0)
+		(effects
+			(font
+				(size 1.6002 1.6002)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6724d68d-ad69-4b52-af24-d6485caa8c32")
+	)
+	(text "!SLAVE - Z3 slave select for interrupt cycles"
+		(exclude_from_sim no)
+		(at 215.9 143.9672 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6900bb1a-8083-44c3-95c8-8f12ca828b76")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 135.89 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e0eaf47-84df-4864-a809-fd7437439afe")
+	)
+	(text "!INTPOLL - An interrupt polling phase is signaled"
+		(exclude_from_sim no)
+		(at 113.03 144.3736 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ed206d2-14a1-43f4-951f-d9d9bd741e5c")
+	)
+	(text "!INTSERV - We're servicing this interrupt phase"
+		(exclude_from_sim no)
+		(at 113.03 150.0632 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "704029d1-8b30-4fc3-9a33-c369e2fb0b7c")
+	)
+	(text "SMASTER - Synched master for fall edge"
+		(exclude_from_sim no)
+		(at 215.9 149.6568 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "713bd389-4d77-41ea-9973-a3c1622d58c9")
+	)
+	(text "SIZ1 - SCSI transfer size"
+		(exclude_from_sim no)
+		(at 215.9 135.4328 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7140e546-e8db-4fb5-90c7-4bf2623e9b3f")
+	)
+	(text "!INTASS - A vector has been assigned"
+		(exclude_from_sim no)
+		(at 113.03 141.5288 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "738b4249-ba37-49f4-8a5b-62d8c0531475")
+	)
+	(text "DOE - Z3 Data phase (data output enable)"
+		(exclude_from_sim no)
+		(at 113.03 71.374 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7567c4b4-8426-4c5a-bf1d-df16bea85d46")
+	)
+	(text "!BDTACK - Z3 data acknowledge, buffered"
+		(exclude_from_sim no)
+		(at 20.32 130.1496 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "75cc7ec2-00ff-4c75-b3ed-83d7ccbdfc74")
+	)
+	(text "!SSYNC - SCSI address synchronizer (internal)"
+		(exclude_from_sim no)
+		(at 215.9 161.036 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7738cc10-d5b9-41bc-b204-714ede7de9d3")
+	)
+	(text "!INTSPC - Partially qualified interrupt space (decode)"
+		(exclude_from_sim no)
+		(at 113.03 152.908 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "77dad6ff-f436-452c-b0c9-c42ed4e27250")
+	)
+	(text "BFCS - 1:Buffered cycle strobe"
+		(exclude_from_sim no)
+		(at 20.32 135.8392 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "78015efc-6ee9-4018-94a0-9e6a86df1c3f")
+	)
+	(text "Design By:"
+		(exclude_from_sim no)
+		(at 221.234 193.4312 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7861756c-7ce6-4d1b-863d-a022f8553228")
+	)
+	(text "A4 - Address A4"
+		(exclude_from_sim no)
+		(at 20.32 68.5292 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "78c1583d-def0-4689-ad28-910811b91232")
+	)
+	(text "A"
+		(exclude_from_sim no)
+		(at 9.271 36.4846 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "78cef88b-937d-441c-b958-6eaec854fab0")
+	)
+	(text "PLDs"
+		(exclude_from_sim no)
+		(at 289.56 198.12 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a44716d-ffb1-4610-a8bd-c3483d911c9e")
+	)
+	(text "!DBOE - Data transfer enable"
+		(exclude_from_sim no)
+		(at 113.03 68.5292 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7dc391c8-1b2c-4b29-8423-7c23f39e1f17")
+	)
+	(text "FC1 - CPU read/write function code"
+		(exclude_from_sim no)
+		(at 113.03 127.3048 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e818f22-dca3-4276-8a70-9eb145bb5ec4")
+	)
+	(text "!NS3 - ROM access counter (internal)"
+		(exclude_from_sim no)
+		(at 215.9 85.598 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f1159ad-9c43-4122-bc4f-d072eaf8d0e1")
+	)
+	(text "!CYCZ3 - On-bus Z3 cycle (internal)"
+		(exclude_from_sim no)
+		(at 20.32 172.8216 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7faef8d6-970a-4212-8198-bf7caf54d064")
+	)
+	(text "!DS0 - Z3 low order data strobe"
+		(exclude_from_sim no)
+		(at 113.03 74.2188 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "80092dbc-d708-4571-8457-1c5d65ac4f86")
+	)
+	(text "!DTSYNC - Synchronizer for DTACK->STERM (internal)"
+		(exclude_from_sim no)
+		(at 113.03 88.4428 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "80fa89ff-d695-465e-9f98-88e6e6577da9")
+	)
+	(text "!SCSI - SCSI chip register address (see SREG)"
+		(exclude_from_sim no)
+		(at 215.9 124.0536 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c5296ef-1989-463d-ae25-9cfbec6530e3")
+	)
+	(text "RCHNG - Registration is changing (internal)"
+		(exclude_from_sim no)
+		(at 215.9 109.8296 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d60f643-3e94-4ebd-b825-de64c2fd21f1")
+	)
+	(text "!AS - SCSI address strobe"
+		(exclude_from_sim no)
+		(at 20.32 96.9772 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8de0a54e-2b0b-4a84-8255-a81804c04a7e")
+	)
+	(text "4 of 8"
+		(exclude_from_sim no)
+		(at 293.37 209.55 0)
+		(effects
+			(font
+				(size 1.6002 1.6002)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fd7947e-d96f-40a6-96b2-6742cc1158ee")
+	)
+	(text "DBLT - Data is latched"
+		(exclude_from_sim no)
+		(at 113.03 59.9948 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "91403a61-affe-4d9c-963e-5f198dff9ccf")
+	)
+	(text "DATE"
+		(exclude_from_sim no)
+		(at 261.874 188.3512 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "920d481c-030a-4b28-943f-25359d29d7cf")
+	)
+	(text "Sheet:"
+		(exclude_from_sim no)
+		(at 282.194 209.9412 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9493c927-4721-4bed-bd6d-eab887bf54c9")
+	)
+	(text "!EFCS - Z3 cycle strobe for DMA"
+		(exclude_from_sim no)
+		(at 113.03 102.6668 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "950118c0-1d56-4734-86f8-b43cf2c96635")
+	)
+	(text "BLOCKBG - after 1st SBG block till end"
+		(exclude_from_sim no)
+		(at 20.32 141.5288 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b4a89c6-647e-47b5-ae89-4b5781d8eac4")
+	)
+	(text "!SLACK - NCR 53C710 slave acknowledge"
+		(exclude_from_sim no)
+		(at 215.9 141.1224 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d62f192-2344-4de8-88f5-1dd09ac88162")
+	)
+	(text "A6 - Address A6"
+		(exclude_from_sim no)
+		(at 20.32 74.2188 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fd66011-48f1-43a0-8339-eaa016429859")
+	)
+	(text "FC0 - CPU read/write function code"
+		(exclude_from_sim no)
+		(at 113.03 124.46 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0fc51f6-7609-4891-8f25-46de3f8772c0")
+	)
+	(text "A0 - SCSI sizing address"
+		(exclude_from_sim no)
+		(at 20.32 57.15 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4036194-66f7-4f39-9455-4f02653924fc")
+	)
+	(text "REV:"
+		(exclude_from_sim no)
+		(at 297.434 203.5912 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a43cacb2-64b8-4911-980d-80fde0849f5d")
+	)
+	(text "!D2Z - Data is transfered to Z3 bus"
+		(exclude_from_sim no)
+		(at 113.03 57.15 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "aba37ebc-1680-4754-af9d-4403e2bc7b17")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 185.674 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac39d54e-1097-4a6e-8abd-cca9de44dcc3")
+	)
+	(text "!INT2 - Zorro bus interrupt 2"
+		(exclude_from_sim no)
+		(at 113.03 138.684 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0b56092-61bc-4206-8178-7e196fea101a")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 235.458 213.3956 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1083d44-c89e-4e87-bb18-0a808924e34a")
+	)
+	(text "FCS - Z3 full cycle strobe"
+		(exclude_from_sim no)
+		(at 113.03 132.9944 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b170370b-f1c6-4059-a786-bc7dba53ad1f")
+	)
+	(text "A1 - SCSI sizing address _or_ A1/Lock signal"
+		(exclude_from_sim no)
+		(at 20.32 59.9948 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3222d5c-d59b-48c6-aae0-9eefe2988f39")
+	)
+	(text "!DS1 - Z3 data strobe"
+		(exclude_from_sim no)
+		(at 113.03 77.0636 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3dc12d2-4002-488a-9cbb-c3ebe080083f")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 36.322 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b63a5292-913d-43db-b302-82dc4773dc3d")
+	)
+	(text "A2 - Address A2"
+		(exclude_from_sim no)
+		(at 20.32 62.8396 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b95b9456-bb3f-425d-8831-adf7f2d3926e")
+	)
+	(text "!NOZ3 - 1:Get off the Z3 bus (stop driving)"
+		(exclude_from_sim no)
+		(at 215.9 74.2188 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b99bcbe5-e5aa-4093-9294-bc59b004243b")
+	)
+	(text "!DS2 - Z3 data strobe"
+		(exclude_from_sim no)
+		(at 113.03 79.9084 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbf23f52-dd4f-4720-97fe-b5a81137401a")
+	)
+	(text "FC2 - CPU read/write function code"
+		(exclude_from_sim no)
+		(at 113.03 130.1496 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bde48bcd-12e5-403d-b6ad-08a92230b069")
+	)
+	(text "!CFGOUT - Configuration chain output"
+		(exclude_from_sim no)
+		(at 20.32 158.5976 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "be57d735-8846-419d-9fb8-d9372bcb04ae")
+	)
+	(text "A"
+		(exclude_from_sim no)
+		(at 310.515 36.4846 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c221d014-aafb-4601-82e9-241907dd7af2")
+	)
+	(text "A23 - Address A23"
+		(exclude_from_sim no)
+		(at 20.32 88.4428 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c27e3f57-a5d8-47e4-aae7-53f55725ed56")
+	)
+	(text "A8 - Address A8 (known as A1 in U202)"
+		(exclude_from_sim no)
+		(at 20.32 77.0636 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3350b59-9913-42f9-ae55-e24131a4fa46")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 86.106 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c64b13a0-04df-4bfb-a541-bc1f79206958")
+	)
+	(text "!REGED - A4091 is registered as Z3 master"
+		(exclude_from_sim no)
+		(at 215.9 106.9848 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c977ec83-48ae-49d0-bc0b-95c4919094f9")
+	)
+	(text "C"
+		(exclude_from_sim no)
+		(at 9.271 136.0526 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cadf1045-3f30-499a-aa10-2e10b6b65409")
+	)
+	(text "CLK - 1:25MHz NCR 53C710 bus clock"
+		(exclude_from_sim no)
+		(at 20.32 167.132 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb738e42-828e-48ce-92c4-72533a7f9544")
+	)
+	(text "B3"
+		(exclude_from_sim no)
+		(at 304.8 203.2 0)
+		(effects
+			(font
+				(size 1.6002 1.6002)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf765977-addf-40a4-85dd-e4e430fdafd6")
+	)
+	(text "BA2 - SCSI burst address"
+		(exclude_from_sim no)
+		(at 20.32 124.46 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf920038-7fd1-47ae-9f7d-79cdfee63148")
+	)
+	(text "!SREG - SCSI chip register select (gated by clock)"
+		(exclude_from_sim no)
+		(at 215.9 152.5016 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfbdc9a0-d0d5-43bf-a01e-bcc1232ef8e9")
+	)
+	(text "a large number of discrete components. Original Commodore source program files for the A4091 GAL"
+		(exclude_from_sim no)
+		(at 20.32 35.7327 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d698275d-94de-49f1-a5e1-c2da8b6de42d")
+	)
+	(text "!INTVEC - An interrupt vector phase is signaled"
+		(exclude_from_sim no)
+		(at 113.03 155.7528 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "db3fffc4-24b5-4e97-9589-e781d76cd05d")
+	)
+	(text "!ASQ - Clocked/qualified version of SCSI AS*"
+		(exclude_from_sim no)
+		(at 20.32 99.822 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dccaf3f7-a0fd-4aad-b993-dad912a60692")
+	)
+	(text "!CBACK - SCSI burst acknowledge"
+		(exclude_from_sim no)
+		(at 20.32 150.0632 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0188615-2fb0-49c6-b6db-03a33aa0e4f8")
+	)
+	(text "C"
+		(exclude_from_sim no)
+		(at 310.515 136.0526 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e097fdf9-44e3-4e20-8759-405242ce8242")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 135.89 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e20b05f8-be08-4e5f-9b51-5768b6726cae")
+	)
+	(text "!BERR - Z3 Bus error"
+		(exclude_from_sim no)
+		(at 20.32 132.9944 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6249cd5-aaeb-42f7-b4af-3525d49e22f0")
+	)
+	(text "!MTCR - Z3 multiple transfer burst cycle strobe"
+		(exclude_from_sim no)
+		(at 215.9 65.6844 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8f6d4a1-1109-46c3-a2a8-e023e3a51258")
+	)
+	(text "!CINH - Z3 cache inhibit"
+		(exclude_from_sim no)
+		(at 20.32 164.2872 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed4774b4-e3f2-450d-b518-083343dea022")
+	)
+	(text "!MTACK - Z3 slave burst strobe"
+		(exclude_from_sim no)
+		(at 215.9 62.8396 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "efa8f976-78e3-46f0-ae16-3acb0975492c")
+	)
+	(text "!SID - SCSI ID jumper access"
+		(exclude_from_sim no)
+		(at 215.9 129.7432 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f209e1a2-59b1-404f-81c7-93c80e370f63")
+	)
+	(text "!EBG - Expansion bus grant"
+		(exclude_from_sim no)
+		(at 113.03 94.1324 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f50290dc-e97f-46c9-a4f7-8d2dfac259dc")
+	)
+	(text "BMASTER - Buffered/inverted version of MASTER"
+		(exclude_from_sim no)
+		(at 20.32 144.3736 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f50d88eb-2dcc-4b3f-bc69-c7d5db9192f5")
+	)
+	(text "!ABOEL - Low order address transfer enable"
+		(exclude_from_sim no)
+		(at 20.32 91.2876 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7dfca61-1165-443c-8a7f-a0bcfabdc011")
+	)
+	(text "PLD Symbols"
+		(exclude_from_sim no)
+		(at 20.32 21.59 0)
+		(effects
+			(font
+				(size 3.556 3.556)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f805d896-ebb9-4457-9f46-8e80feb9f6b6")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 235.458 11.2116 0)
+		(effects
+			(font
+				(size 1.2802 1.2802)
+				(color 136 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbd6f895-1154-4653-9072-1fe2f2a4da9d")
+	)
+	(text "!NS1 - ROM access counter (internal)"
+		(exclude_from_sim no)
+		(at 215.9 79.9084 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbe17048-9563-4d20-9a56-36983f7d90ff")
+	)
+	(text "© 1993 Commodore Business Machines"
+		(exclude_from_sim no)
+		(at 198.12 209.55 0)
+		(effects
+			(font
+				(size 1.9558 1.9558)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fde8bbef-6a8c-4429-b6b0-999b12eb860f")
+	)
+	(text "!NACK - Data acknowledge"
+		(exclude_from_sim no)
+		(at 215.9 71.374 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdf9fa1b-aae0-48e6-8697-8647eb59259f")
+	)
+	(text "2021-11-09"
+		(exclude_from_sim no)
+		(at 261.62 198.12 0)
+		(effects
+			(font
+				(size 1.4224 1.4224)
+				(color 0 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fee25f49-ebb0-42fd-aaf3-25e2ba42e9df")
+	)
+	(polyline
+		(pts
+			(xy 110.998 211.2373) (xy 110.998 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "06d9fb3c-85ba-4900-80c7-6fd622d42c95")
+	)
+	(polyline
+		(pts
+			(xy 310.134 211.2373) (xy 310.134 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "081766ce-d113-4eef-8801-88bbf51d450f")
+	)
+	(polyline
+		(pts
+			(xy 310.134 11.5933) (xy 310.134 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "0d068205-8989-44d1-8dbc-b8b25135052b")
+	)
+	(polyline
+		(pts
+			(xy 11.43 61.3773) (xy 8.89 61.3773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "1747a58f-a620-45fd-b152-eedde95a6882")
+	)
+	(polyline
+		(pts
+			(xy 61.214 11.5933) (xy 61.214 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "2120bc6d-f747-4903-9567-e79003951811")
+	)
+	(polyline
+		(pts
+			(xy 110.998 11.5933) (xy 110.998 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "2702cf77-884d-4197-8c64-7d78323a7b01")
+	)
+	(polyline
+		(pts
+			(xy 239.014 189.6212) (xy 239.014 204.8612)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "289b1995-050e-46eb-852b-36f64f04498f")
+	)
+	(polyline
+		(pts
+			(xy 310.134 160.9453) (xy 312.674 160.9453)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "295623a3-a97d-4cae-8561-c573bcb863c8")
+	)
+	(polyline
+		(pts
+			(xy 279.654 204.8612) (xy 279.654 211.2112)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "2ed75a00-5e06-4f95-ae86-05de7e443477")
+	)
+	(polyline
+		(pts
+			(xy 310.134 210.7293) (xy 312.674 210.7293)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "3c686550-211c-4886-9760-2f7379bc7226")
+	)
+	(polyline
+		(pts
+			(xy 310.134 61.3773) (xy 312.674 61.3773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "48825838-959a-4390-8691-c8888ab3d977")
+	)
+	(polyline
+		(pts
+			(xy 11.43 210.7293) (xy 8.89 210.7293)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "4c10010c-ea12-4c79-b17c-92cce025bafc")
+	)
+	(polyline
+		(pts
+			(xy 11.43 160.9453) (xy 8.89 160.9453)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "4ce78542-987e-4abb-9f1e-2e3b96b24dec")
+	)
+	(polyline
+		(pts
+			(xy 219.964 183.2712) (xy 219.964 189.6212)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "6839d704-1fc6-4d91-8935-f82af11b86be")
+	)
+	(polyline
+		(pts
+			(xy 260.858 183.2712) (xy 260.858 189.6212)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "71395c9d-c099-4c30-8760-c5a904f5f3ba")
+	)
+	(polyline
+		(pts
+			(xy 11.43 111.1613) (xy 8.89 111.1613)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "7a298b5d-aaff-44ca-8c0b-7352c422170d")
+	)
+	(polyline
+		(pts
+			(xy 210.566 11.5933) (xy 210.566 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "88970bea-28c0-4c4b-b3ea-91c0596f1a85")
+	)
+	(polyline
+		(pts
+			(xy 310.134 111.1613) (xy 312.674 111.1613)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "9575e58e-34b0-4108-afa2-f01a8ebab331")
+	)
+	(polyline
+		(pts
+			(xy 210.566 211.2373) (xy 210.566 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "af9d6e70-b350-428b-89a9-438b18c92683")
+	)
+	(polyline
+		(pts
+			(xy 160.782 211.2373) (xy 160.782 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "b5f467f3-f119-4dd2-8cf9-64b19da2496a")
+	)
+	(polyline
+		(pts
+			(xy 260.858 189.6212) (xy 260.858 204.8612)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "be5c4673-c8ef-47fd-a857-54836fde8cf0")
+	)
+	(polyline
+		(pts
+			(xy 279.654 204.8612) (xy 310.134 204.8612)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "c01f526c-9e83-4828-a924-5029ffc3725f")
+	)
+	(polyline
+		(pts
+			(xy 61.214 211.2373) (xy 61.214 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "c6b0be17-73fe-40d0-8bd8-96ea61d12a70")
+	)
+	(polyline
+		(pts
+			(xy 260.35 211.2373) (xy 260.35 213.7773)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "c7c5d08f-8111-4c87-a416-214d638b8de3")
+	)
+	(polyline
+		(pts
+			(xy 260.35 11.5933) (xy 260.35 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "cb0344a2-6826-4c05-9448-ff03425f90d3")
+	)
+	(polyline
+		(pts
+			(xy 160.782 11.5933) (xy 160.782 9.0533)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "d0f94d42-a2df-4e17-8d0b-b4c7f37ead82")
+	)
+	(polyline
+		(pts
+			(xy 195.834 204.8612) (xy 219.964 204.8612)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+			(color 136 0 0 1)
+		)
+		(uuid "eb05f048-482d-43d9-9925-16274ff4e42f")
+	)
+	(image
+		(at 207.772 194.4472)
+		(scale 0.208045)
+		(uuid "30638b4f-a16d-4456-bca4-83c662f2c190")
+		(data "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"
+		)
+	)
+)

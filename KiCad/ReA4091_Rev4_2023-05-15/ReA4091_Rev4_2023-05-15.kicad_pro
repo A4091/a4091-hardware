@@ -1,0 +1,121 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_hole_clearance": 0.15,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      },
+      "track_widths": [
+        0,
+        0.15,
+        0.2,
+        0.254,
+        0.4,
+        0.8
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.6096,
+          "drill": 0.3048
+        }
+      ]
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "ReA4091_Rev4_2023-05-15.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.6096,
+        "via_drill": 0.3048
+      },
+      {
+        "name": "Power",
+        "clearance": 0.18,
+        "track_width": 0.2,
+        "via_diameter": 0.6096,
+        "via_drill": 0.3048
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [
+    [
+      "8cea175b-ebd3-5182-90a6-e824adb332c1",
+      "Root"
+    ],
+    [
+      "394dbf98-be16-5fbe-aa12-e936837df5eb",
+      "SCSI"
+    ],
+    [
+      "df174234-29b1-5995-91b8-6645f9903bf0",
+      "NCR53C710"
+    ],
+    [
+      "d101d887-db66-55b2-bc6c-7ef2d015d81e",
+      "PLD Symbols"
+    ],
+    [
+      "da4d1a21-aa7c-5b6e-a1ac-722888ae8fce",
+      "PLDs"
+    ],
+    [
+      "a1824767-aaca-5ab1-84e0-a0d23d96dc9c",
+      "Zorro"
+    ],
+    [
+      "79d2fc6b-577a-5b63-9a8b-7f20a51a6282",
+      "Power"
+    ],
+    [
+      "5c014473-2e5f-53d2-a543-84f582f10df9",
+      "SCSI Term"
+    ]
+  ],
+  "text_variables": {},
+  "schematic": {
+    "drawing_sheet_file": "${KIPRJMOD}/Frame.kicad_wks",
+    "page_layout_descr_file": "${KIPRJMOD}/Frame.kicad_wks",
+    "connection_grid_size": 10.0,
+    "meta": {
+      "version": 1
+    }
+  }
+}
